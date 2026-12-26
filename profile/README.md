@@ -1,19 +1,19 @@
 ![Loop](https://raw.githubusercontent.com/loop-group-br/.github/main/loop.svg)
 
-## Visão computacional para casas e empresas
+## Loop Group
 
-Em Curitiba, estamos desenvolvendo o **Loop OS** para conectar câmeras e sensores aos sistemas que as pessoas já usam. Começamos com duas perguntas.
+Somos um grupo de tecnologia de Curitiba, Brasil. Criamos produtos que conectam pessoas, empresas e prestadores de serviço. Nosso objetivo é simplificar tarefas que hoje exigem alternar entre aplicativos, planilhas e conversas.
 
-### O carro saiu. O portão fechou?
+### O que estamos construindo
 
-Com o **Loop Security**, queremos que o morador escolha o que acompanhar e quando receber um aviso. Se o portão continuar aberto depois do tempo definido, o celular recebe um alerta com a imagem do momento. Se fechar normalmente, o celular fica em silêncio.
+- **Gestão e inteligência artificial** — Software e agentes de IA para acompanhar pedidos, organizar o estoque e ajudar equipes a decidir o que comprar e quando.
+- **Marketplace e logística** — Uma rede para conectar quem compra a fornecedores e transportadores parceiros, considerando disponibilidade, preço e rota de entrega.
+- **Casa conectada e segurança** — Dispositivos e automações para o dia a dia. Com o **Loop Security**, queremos que cada pessoa escolha quais eventos merecem um alerta, como um portão que ficou aberto.
 
-### O caminhão chegou. O que falta para sair?
+O **Loop OS** é a base de software que estamos desenvolvendo para integrar esses produtos. A ideia é que cada um funcione por conta própria e possa compartilhar informações com os demais quando o usuário autorizar.
 
-Na expedição de uma distribuidora, a câmera registra a chegada à doca. O sistema de gestão mostra que 18 das 20 caixas do pedido estão prontas. No **Loop OS**, a equipe poderá ver o que falta, assumir a pendência e confirmar o início do carregamento.
+### Como isso funciona na prática
 
-A próxima etapa é conectar estabelecimentos a fornecedores e transportadores parceiros. Quando um restaurante precisar repor um ingrediente, a ideia é comparar estoque, preço e rotas de entrega antes de confirmar a compra.
+Imagine um restaurante em Curitiba que precisa repor tomates antes do almoço. O sistema de gestão identifica a necessidade. Um agente consulta os distribuidores, compara preços e encontra uma entrega que cabe na rota de um parceiro. O responsável pelo restaurante escolhe a oferta e confirma o pedido.
 
----
-
-**Como projetamos a Loop** · Priorizamos o processamento local das imagens. A câmera registra o que está visível, o software de gestão fornece os dados do pedido e as pessoas confirmam as decisões.
+O restaurante decide o que comprar, o distribuidor fornece o produto e o transportador faz a entrega. A Loop conecta os três e acompanha o pedido até a chegada.
